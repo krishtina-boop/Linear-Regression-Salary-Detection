@@ -1,0 +1,66 @@
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: hwb(220 96% 2%);
+}
+
+.container {
+  width: 400px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #0078ff;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  background: #005fcc;
+}
+
+.output {
+  margin-top: 25px;
+  padding: 15px;
+  background: #eef3ff;
+  border-left: 4px solid #0078ff;
+  border-radius: 5px;
+}
+
+#salaryResult {
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+}
